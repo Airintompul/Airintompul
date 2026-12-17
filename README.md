@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Airin Olga Chelsea Sitompul
+1# Hi there! 👋 I'm Airin Olga Chelsea Sitompul
 
 ### 🎓 Information Technology Student | Indonesia
 
@@ -54,7 +54,6 @@ Welcome to my GitHub profile! I'm an Information Technology student passionate a
 | Project | Description | Technologies |
 |---|---|---|
 | CoolSense | IoT-based CO₂ monitoring and prediction system | Python, GRU, ESP32 |
-| CELS | Educational information management system | Laravel, PHP |
 | Book Loan App | Mobile book borrowing application | Flutter, Laravel |
 | Harmonis Plastik | Web-based business application | Laravel, PHP |
 
